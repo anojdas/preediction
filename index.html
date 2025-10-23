@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tashan Win Page</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html, body {
+        height: 100%;
+        width: 100%;
+        font-family: 'Courier New', monospace;
+        background-color: #0d0d2b;
+        color: #00ff00;
+        overflow-x: hidden;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px 10px;
+        justify-content: flex-start;
+    }
+
+    .top-logo {
+        max-width: 300px;
+        width: 80%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .boxes-container {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+
+    .box {
+        padding: 12px 20px;
+        border-radius: 25px;
+        font-weight: bold;
+        text-align: center;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(4px);
+        font-size: 14px;
+    }
+
+    .login {
+        background-color: rgba(17, 17, 17, 0.6);
+        border: 2px solid rgba(0, 255, 0, 0.7);
+        color: #00ff00;
+        box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+    }
+
+    .login:hover {
+        background-color: rgba(0, 255, 0, 0.2);
+        color: #0d0d2b;
+        box-shadow: 0 0 20px rgba(0, 255, 0, 0.8);
+    }
+
+    .blue-box {
+        background-color: rgba(0, 123, 255, 0.7);
+        border: 2px solid rgba(173, 216, 230, 0.7);
+        color: #ffffff;
+        box-shadow: 0 0 10px rgba(173, 216, 230, 0.5);
+    }
+
+    .blue-box:hover {
+        background-color: rgba(0, 123, 255, 0.9);
+        box-shadow: 0 0 20px rgba(173, 216, 230, 0.8);
+    }
+
+    .banner-image {
+        max-width: 600px;
+        width: 90%;
+        height: auto;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    .welcome-text {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .welcome-text span:first-child {
+        display: block;
+        font-size: 24px;
+        color: #ffffff;
+    }
+
+    .welcome-text span:last-child {
+        display: block;
+        font-size: 32px;
+        color: orange;
+        font-weight: bold;
+        letter-spacing: 1.5px;
+    }
+
+    .register-now-text {
+        text-align: center;
+        font-size: 20px;
+        color: #00ff00;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .reward-amount {
+        text-align: center;
+        font-size: 32px;
+        color: orange;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .description-text {
+        text-align: center;
+        font-size: 14px;
+        font-weight: bold;
+        color: #ffffff;
+        max-width: 90%;
+        line-height: 1.5;
+        margin-bottom: 30px;
+    }
+
+    .orange-button {
+        background-color: orange;
+        color: #0d0d2b;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 15px 50px;
+        border-radius: 50px;
+        border: none;
+        cursor: pointer;
+        text-align: center;
+        margin: 10px 0;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-block;
+        box-shadow: 0 0 10px orange, 0 0 20px orange, 0 0 30px orange;
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .orange-button:hover {
+        background-color: darkorange;
+        transform: scale(1.05);
+        box-shadow: 0 0 20px orange, 0 0 30px orange, 0 0 40px orange;
+    }
+
+    /* Floating particles */
+    .particle {
+        position: absolute;
+        width: 5px;
+        height: 5px;
+        background-color: #00ff00;
+        border-radius: 50%;
+        opacity: 0.7;
+        animation: float 5s infinite;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px) translateX(0px); opacity: 0.7; }
+        50% { transform: translateY(-150px) translateX(50px); opacity: 0.3; }
+        100% { transform: translateY(0px) translateX(0px); opacity: 0.7; }
+    }
+
+    @media screen and (max-width: 600px) {
+        .welcome-text span:first-child { font-size: 18px; }
+        .welcome-text span:last-child { font-size: 24px; }
+        .register-now-text { font-size: 16px; }
+        .reward-amount { font-size: 24px; }
+        .orange-button { font-size: 16px; padding: 12px 30px; }
+        .description-text { font-size: 12px; }
+        .boxes-container .box { font-size: 12px; padding: 10px 15px; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Top Logo -->
+    <img src="https://tashanwin.pmkisansamman.com/wp-content/uploads/2025/06/cropped-Tashan-Win-Game-300x77.png" class="top-logo" alt="Tashan Win Logo">
+
+    <!-- Original buttons (green/blue) top -->
+    <div class="boxes-container">
+        <a href="https://www.tswingg.cc/#/register?invitationCode=565283713957" target="_blank" class="box login">LOGIN</a>
+        <a href="https://www.tswingg.cc/#/register?invitationCode=565283713957" target="_blank" class="box blue-box">REGISTER</a>
+        <a href="https://t.me/+cQ9_Jrdgmuo2OTBl" target="_blank" class="box blue-box">JOIN PREDICTION</a>
+    </div>
+
+    <!-- Banner Image -->
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgxSSc4i0WBifUyOr0PeE0ft20_ZiPqGLzoQ&s" class="banner-image" alt="Banner">
+
+    <!-- Welcome Text -->
+    <div class="welcome-text">
+        <span>WELCOME TO</span>
+        <span>TASHAN WIN</span>
+    </div>
+
+    <!-- Register Now & Reward -->
+    <div class="register-now-text">REGISTER NOW AND GET</div>
+    <div class="reward-amount">₹500</div>
+
+    <!-- Description -->
+    <div class="description-text">
+        Tashan Win Games is a premium online gaming platform designed for players who seek thrilling and rewarding entertainment. With our intuitive interface and seamless experience, we offer an electrifying environment for both beginners and experienced gamers. Dive into dynamic challenges, explore exciting features, and sharpen your skills in our vibrant gaming universe. Join Tashan Win Games today and experience the ultimate playground of excitement!
+    </div>
+
+    <!-- Orange Buttons at bottom line by line -->
+    <a href="https://www.tswingg.cc/#/register?invitationCode=565283713957" target="_blank" class="orange-button">REGISTER NOW</a>
+    <a href="https://www.tswingg.cc/#/register?invitationCode=565283713957" target="_blank" class="orange-button">LOGIN</a>
+    <a href="https://t.me/+cQ9_Jrdgmuo2OTBl" target="_blank" class="orange-button">JOIN PREDICTION</a>
+</div>
+
+<!-- Floating Particles -->
+<div class="particle" style="top: 20%; left: 10%;"></div>
+<div class="particle" style="top: 40%; left: 30%;"></div>
+<div class="particle" style="top: 60%; left: 50%;"></div>
+<div class="particle" style="top: 80%; left: 70%;"></div>
+<div class="particle" style="top: 50%; left: 80%;"></div>
+
+</body>
+</html>
